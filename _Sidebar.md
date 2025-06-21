@@ -1,4 +1,4 @@
 # Dto Hydrator
-[Home] [home]
+* [Home] [home]
 
 [home]: https://github.com/juliocachaydev/dtoHydrator/wiki
